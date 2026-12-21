@@ -1,0 +1,26 @@
+## Interface: 16001
+# Interface 16001 = WoW: Forever 1.60.1. Confirmed in game (/dump GetBuildInfo() ->
+# "1.60.1", "70938", "Nov 12 2026", 16001) and matches the client UI files from build
+# 1.60.1.70862. If a Forever patch bumps the version (e.g. 1.60.2 -> 16002), update the
+# number above, or tick "Load out of date AddOns" on the character-select AddOns screen.
+# When files are added to this list, fully restart the game: /reload does not load new files.
+## Title: MWAF - Make WoW Amazing Forever
+## Notes: Make WoW Amazing Forever: one window for console variables (CVars) - camera distance, graphics, grass and draw distance, nameplates, sound and interface. Stage changes, apply live with no reload, reset to defaults, paste /console lines and save presets. /mwaf
+## Author: Raxxiety
+## Version: 1.1.2
+## X-Build: 1.60.1.70938
+## X-Website: https://www.twitch.tv/raxxiety
+## X-License: GPL-3.0 (see LICENSE)
+## SavedVariables: MWAFDB
+
+Compat.lua
+Changelog.lua
+CVarData.lua
+Defaults.lua
+Parser.lua
+Core.lua
+Commands.lua
+UI.lua
+Options.lua
+MinimapButton.lua
+GameMenuButton.lua
